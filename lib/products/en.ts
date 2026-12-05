@@ -1377,4 +1377,364 @@ export const en: Record<ProductSlug, ProductCopy> = {
       },
     ],
   },
+
+  vayamail: {
+    name: "VayaMail",
+    category: "Email migration tool",
+    tagline:
+      "Move a mailbox to a new host over IMAP: every folder, original dates and read status, nothing copied twice.",
+    title: "VayaMail — Move Email to a New Host Without Losing Anything",
+    description:
+      "Migrate a mailbox from one email host to another over IMAP: every folder, original dates, read status and flags, with no duplicates. Free up to 1 GB.",
+    keywords: [
+      "email migration tool",
+      "IMAP migration",
+      "migrate email to new host",
+      "cPanel email migration",
+      "move email to Google Workspace",
+      "import mbox to IMAP",
+      "bulk email migration",
+    ],
+    h1: "VayaMail: move your email to a new host without missing a thing",
+    lead: "VayaMail copies a mailbox straight from the old server to the new one over IMAP, or imports mail saved by Thunderbird, Apple Mail or Gmail Takeout. Every folder, the original dates and read status come across, and nothing is copied twice.",
+    facts: [
+      { label: "Type", value: "Web application and command-line tool" },
+      { label: "Works with", value: "Any IMAP mailbox" },
+      { label: "Free", value: "One mailbox up to 1 GB, no account" },
+      { label: "Old mailbox", value: "Only read, never changed" },
+    ],
+    overview: [
+      "Changing email hosts usually means moving years of mail: from shared hosting on cPanel, Plesk or DirectAdmin to another host, to Google Workspace or to Zoho. VayaMail does it over IMAP. You enter the old and new address with their passwords, it finds the server settings, tests both connections, shows which folders it will copy, and starts.",
+      "Messages are streamed from one server to the other and never stored. Sent, Drafts, Trash and Spam are matched by role whatever they are called on either side, and each message keeps its original received date, read status and flags. A migration can be resumed or repeated without duplicates, and after you switch the domain's MX records, a sync copies only the mail that arrived in between.",
+    ],
+    features: [
+      {
+        title: "Every folder, matched by role",
+        body: "The whole folder structure is recreated on the new server. Sent, Drafts, Trash and Spam land in the right place even when the two hosts name them differently.",
+      },
+      {
+        title: "Dates, read status and flags kept",
+        body: "Each message keeps its original received date, read or unread status, stars, answered and draft flags, and its attachments.",
+      },
+      {
+        title: "Nothing copied twice",
+        body: "Messages already in the new mailbox are skipped, so a migration can be resumed or run again. After the MX switch, a sync brings over only what arrived in between.",
+      },
+      {
+        title: "Read-only and private",
+        body: "Nothing in the old mailbox is deleted, moved or marked as read. Mail is never stored, and passwords are encrypted for the job and deleted when it ends.",
+      },
+      {
+        title: "Server settings found for you",
+        body: "Type the two addresses and VayaMail finds the IMAP servers, ports and security for each, including Gmail, Outlook.com, Zoho and common shared hosts.",
+      },
+      {
+        title: "Import saved mail",
+        body: "Upload .mbox and .eml files from Thunderbird, Apple Mail or Gmail Takeout straight into a mailbox. Files are read in the browser and never stored.",
+      },
+      {
+        title: "Bulk migration from a CSV",
+        body: "Move a whole company or a client's domain at once: list the mailboxes in a table or a CSV and watch the progress of each one.",
+      },
+      {
+        title: "A free command-line tool",
+        body: "The same engine as a free CLI with no size limit. Passwords never leave your computer, and it also imports Outlook .pst files.",
+      },
+    ],
+    audience: [
+      "Businesses changing email hosts",
+      "Agencies and web developers moving client domains",
+      "IT admins leaving an old cPanel, Plesk or DirectAdmin server",
+      "Teams moving to Google Workspace or Zoho Mail",
+      "Anyone with old mail in Thunderbird, Apple Mail or a Gmail Takeout file",
+    ],
+    steps: [
+      {
+        title: "Enter both mailboxes",
+        body: "Type the old and new address with their passwords. VayaMail finds the server settings and tests both connections.",
+      },
+      {
+        title: "Review the folders",
+        body: "See which folders will be copied and where they will go. Trash and Spam are left out unless you include them.",
+      },
+      {
+        title: "Copy and sync",
+        body: "Watch the live progress and get a report of what was copied. After switching MX, run a sync for the mail that arrived meanwhile.",
+      },
+    ],
+    lists: [
+      {
+        title: "Pricing",
+        items: [
+          "Free: one mailbox up to 1 GB, no account needed",
+          "$5 per mailbox of any size, with unlimited re-syncs for 30 days",
+          "$49 once for unlimited mailboxes of any size, including bulk migrations",
+          "The command-line tool is free, with no size limit",
+        ],
+        note: "No subscription.",
+      },
+    ],
+    freeTools: [
+      {
+        name: "Email settings finder",
+        body: "The IMAP, SMTP and POP3 server, port and security for any address.",
+        href: "https://vayamail.com/tools/email-settings",
+      },
+      {
+        name: "Mail server check",
+        body: "What answers on every standard port, with TLS and login methods.",
+        href: "https://vayamail.com/tools/mail-server-check",
+      },
+      {
+        name: "Mail SSL certificate check",
+        body: "Who issued a mail server's certificate, the names it covers and when it expires.",
+        href: "https://vayamail.com/tools/ssl-check",
+      },
+      {
+        name: "Email DNS check",
+        body: "MX, SPF, DKIM and DMARC, with the problems that send mail to spam.",
+        href: "https://vayamail.com/tools/dns-check",
+      },
+      {
+        name: "BIMI checker",
+        body: "Whether your logo can show next to your mail in the inbox.",
+        href: "https://vayamail.com/tools/bimi-checker",
+      },
+      {
+        name: "BIMI generator",
+        body: "Turns an SVG logo into the BIMI format and writes the DNS record.",
+        href: "https://vayamail.com/tools/bimi-generator",
+      },
+      {
+        name: "Email header analyzer",
+        body: "The servers a message passed through, the delays and its SPF, DKIM and DMARC results.",
+        href: "https://vayamail.com/tools/email-header-analyzer",
+      },
+      {
+        name: "Email signature creator",
+        body: "A signature ready to paste into Gmail, Outlook, Apple Mail or Thunderbird.",
+        href: "https://vayamail.com/tools/email-signature",
+      },
+    ],
+    faqs: [
+      {
+        q: "Will I lose any email?",
+        a: "No. Every folder is copied with the original dates, read status and flags, and the old mailbox is only read, never changed. Anything that cannot be copied, such as a message too large for the new host, is listed in the report with the reason.",
+      },
+      {
+        q: "Can I run the migration again?",
+        a: "Yes. Messages already in the new mailbox are matched by Message-ID and size and skipped, so a run can be resumed or repeated without duplicates.",
+      },
+      {
+        q: "What happens to my passwords?",
+        a: "In the web app they are stored encrypted only for the job and deleted when you cancel or ask, or automatically 24 hours after the job finishes. With the command-line tool they never leave your computer.",
+      },
+      {
+        q: "Does it work with Gmail and Outlook.com?",
+        a: "Yes, with an app password. Microsoft 365 work accounts that require Microsoft sign-in are not supported yet.",
+      },
+      {
+        q: "Can I import mail from Thunderbird or Apple Mail?",
+        a: "Yes. Upload the .mbox or .eml files in the browser and VayaMail puts them into the new mailbox. Outlook .pst files go through the free command-line tool.",
+      },
+      {
+        q: "How much does it cost?",
+        a: "One mailbox up to 1 GB is free. Larger mailboxes are $5 each, or $49 once for unlimited mailboxes. There is no subscription, and the command-line tool is free.",
+      },
+    ],
+    imageAlt:
+      "VayaMail: transfer your email to a new host without missing a thing.",
+    screenshots: [
+      {
+        alt: "VayaMail home page with the old and new mailbox fields and a migration from cPanel to Hostinger in progress",
+        caption: "Start with two addresses",
+      },
+      {
+        alt: "VayaMail migration wizard asking for the old mailbox address and password, with the four steps listed",
+        caption: "Migration wizard",
+      },
+      {
+        alt: "VayaMail import page for mbox and eml files saved by Thunderbird, Apple Mail or Gmail Takeout",
+        caption: "Import saved mail",
+      },
+      {
+        alt: "VayaMail command-line tool page with a terminal showing a finished migration",
+        caption: "Command-line tool",
+      },
+      {
+        alt: "VayaMail email DNS check showing the MX and SPF records of a domain",
+        caption: "Email DNS check",
+      },
+    ],
+  },
+
+  shotfast: {
+    name: "ShotFast",
+    category: "Screenshot mockup editor",
+    tagline:
+      "Polished screenshot mockups and App Store screenshots in seconds, free in your browser.",
+    title: "ShotFast — Screenshot Mockups & App Store Screenshots, Free",
+    description:
+      "Turn a screenshot into a polished mockup with device frames, 3D angles and backgrounds, or build App Store and Google Play sets. Free, in the browser.",
+    keywords: [
+      "screenshot mockup generator",
+      "app store screenshot generator",
+      "device mockup",
+      "browser mockup",
+      "3D screenshot mockup",
+      "google play screenshots",
+      "product hunt gallery image",
+    ],
+    h1: "ShotFast: polished screenshots in seconds",
+    lead: "ShotFast turns any screenshot into a polished image. Drop it in and pick a look: phones, tablets, laptops and browsers in real 3D, backgrounds, captions and watermarks. Or build a full App Store and Google Play screenshot set in every required size.",
+    facts: [
+      { label: "Type", value: "Web application" },
+      { label: "Runs in", value: "Any modern browser" },
+      { label: "Free plan", value: "No account, images stay on your device" },
+      { label: "Languages", value: "English, French, German, Spanish" },
+    ],
+    overview: [
+      "ShotFast is a screenshot editor for app developers, founders and marketers who need good-looking product images without opening a design tool. The home page is the editor: paste a screenshot, choose a frame, an angle and a background, and export.",
+      "App Store mode builds complete store sets for the App Store, Mac App Store and Google Play, with captions in several languages, exported as one .zip. Everything is processed in the browser, so on the free plan your images never leave your device. Pro adds more frames, 4× export, Studio layers, a cloud library and an MCP server for AI agents.",
+    ],
+    features: [
+      {
+        title: "Device and browser frames",
+        body: "Glass, light and dark browser and a phone frame for free. Pro adds Android phones, tablets, laptops, desktops, watches and OS windows, in clay colours too.",
+      },
+      {
+        title: "Real 3D angles",
+        body: "Orbit, roll, skew, perspective and zoom on every shot, with presets such as Hero, Isometric and Lay flat. Drag on the shot to turn it.",
+      },
+      {
+        title: "Backgrounds, captions and watermarks",
+        body: "Gradients, wallpapers and shapes behind the shot, a headline on top, and your watermark in the corner.",
+      },
+      {
+        title: "App Store and Google Play sets",
+        body: "A slide strip for the whole set, every required size for the App Store, Mac App Store and Google Play, and captions in several languages, exported as one .zip.",
+      },
+      {
+        title: "Studio for page captures",
+        body: "Open a screenshot or capture a page with the Chrome extension, then lift cards and buttons off it, add depth, 3D, callouts and redactions.",
+      },
+      {
+        title: "Private by design",
+        body: "Images are processed in your browser. They leave your device only if you are a paid user and choose to save to your library.",
+      },
+      {
+        title: "Sharp exports",
+        body: "PNG, JPG or WebP at 1× for free, 2× and 4× with Pro, up to 8192 px on the long side, or straight to the clipboard.",
+      },
+      {
+        title: "MCP server for AI agents",
+        body: "Connect Claude, Codex, Cursor or Grok, describe the image you want and hand over a screenshot. The agent renders it with the same engine as the editor.",
+      },
+    ],
+    audience: [
+      "Indie developers shipping to the App Store and Google Play",
+      "Founders preparing a launch on Product Hunt or X",
+      "Marketers who need product images without a designer",
+      "Developers writing docs, changelogs and blog posts",
+      "Agencies preparing screenshots for client apps",
+    ],
+    steps: [
+      {
+        title: "Drop in a screenshot",
+        body: "Paste it, drag it in or pick a file. It stays in your browser.",
+      },
+      {
+        title: "Pick a look",
+        body: "Start from a preset, then change the frame, angle, background and text.",
+      },
+      {
+        title: "Export",
+        body: "Download a PNG, JPG or WebP, copy it to the clipboard, or export a whole App Store set as a .zip.",
+      },
+    ],
+    lists: [
+      {
+        title: "Free and Pro",
+        items: [
+          "Free: frames, backgrounds, orbit and zoom, text and 1× export, no account",
+          "Pro: $9 a month or $79 a year, with every frame, 2× and 4× export, larger App Store sets, Studio layers, a cloud library and the MCP server",
+          "7-day pass: every Pro editing and export feature for 7 days, $7 once, never renews",
+          "Founder pass: Pro for life, $149 once, in limited numbers",
+        ],
+      },
+    ],
+    freeTools: [
+      {
+        name: "iPhone mockup generator",
+        body: "Put an app screenshot in a clean phone frame with a background and a 3D tilt.",
+        href: "https://shotfa.st/iphone-mockup",
+      },
+      {
+        name: "Browser mockup generator",
+        body: "Wrap a website screenshot in a light or dark browser frame with an editable URL.",
+        href: "https://shotfa.st/browser-mockup",
+      },
+      {
+        name: "Google Play screenshot maker",
+        body: "Store screenshots with captions and Android frames, in the sizes the Play Console wants.",
+        href: "https://shotfa.st/google-play-screenshots",
+      },
+      {
+        name: "Product Hunt gallery image maker",
+        body: "Gallery images at 1270 × 760 with frames, backgrounds and captions.",
+        href: "https://shotfa.st/product-hunt-gallery-image",
+      },
+      {
+        name: "Open Graph image generator",
+        body: "Social preview images at 1200 × 630 from a screenshot and a headline.",
+        href: "https://shotfa.st/og-image",
+      },
+    ],
+    faqs: [
+      {
+        q: "Is ShotFast free?",
+        a: "Yes. Frames, backgrounds, orbit and zoom, text and 1× export are free and need no account. Pro adds more frames, 2× and 4× export, larger App Store sets, Studio layers and a cloud library.",
+      },
+      {
+        q: "Do my screenshots get uploaded?",
+        a: "No. Everything is processed in your browser. Images leave your device only if you are a paid user and choose to save them to your library.",
+      },
+      {
+        q: "Can it make App Store screenshots?",
+        a: "Yes. App Store mode builds a complete set for the App Store, Mac App Store and Google Play, in every required size and with captions in several languages, and exports it as one .zip.",
+      },
+      {
+        q: "Can I tilt the screenshot in 3D?",
+        a: "Yes. Every shot has orbit, roll, skew, perspective and zoom, with presets such as Hero, Isometric and Lay flat.",
+      },
+      {
+        q: "Can an AI agent make the images?",
+        a: "Yes. With Pro you get an MCP server: connect Claude, Codex, Cursor, Grok or another MCP client and ask for a mockup or an App Store set in plain words.",
+      },
+      {
+        q: "Which languages does the editor support?",
+        a: "English, French, German and Spanish.",
+      },
+    ],
+    imageAlt:
+      "ShotFast: polished screenshot mockups and App Store screenshots in seconds, free in your browser.",
+    screenshots: [
+      {
+        alt: "ShotFast mockup editor with a website screenshot tilted in 3D on a blue background",
+        caption: "Mockup editor",
+      },
+      {
+        alt: "ShotFast App Store mode with a three-slide set of iPhone screenshots and captions",
+        caption: "App Store set",
+      },
+      {
+        alt: "ShotFast Studio with a web page capture in a browser frame at a hero tilt",
+        caption: "Studio",
+      },
+      {
+        alt: "ShotFast MCP server page for connecting Claude, Codex, Cursor or Grok",
+        caption: "MCP server for AI agents",
+      },
+    ],
+  },
 };

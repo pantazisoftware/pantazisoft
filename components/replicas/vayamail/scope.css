@@ -1,0 +1,38 @@
+/* ── VayaMail scope ───────────────────────────────────────────────────────
+   VayaMail's palette and faces, copied from its apps/web/src/app/globals.css
+   (@theme), so the replicas render in its colours and type. The names are
+   prefixed (--vm-*) because several (paper, ink, line) also exist on this
+   site with other values; the replicas use them as bg-(--vm-paper) etc. */
+.vm {
+  --vm-paper: #f3f5f2;
+  --vm-surface: #ffffff;
+  --vm-field: #f8faf7;
+  --vm-ink: #15213a;
+  --vm-ink-2: #1f2d4b;
+  --vm-night: #0e172b;
+  --vm-muted-ink: #4f5b70;
+  --vm-subtle: #5b6577;
+  --vm-line: #d5dbe2;
+  --vm-line-soft: #e3e8ee;
+  --vm-line-strong: #b9c2ce;
+  --vm-blue: #1f4fd1;
+  --vm-blue-hover: #163a9e;
+  --vm-blue-soft: #e8eefc;
+  --vm-amber: #f2c266;
+  --vm-amber-ink: #8a5a0b;
+  --vm-amber-deep: #7a4a06;
+  --vm-amber-soft: #fdf3e1;
+  --vm-green: #1e7a4c;
+  --vm-green-ink: #155c39;
+  --vm-green-deep: #24493a;
+  --vm-green-soft: #eaf5ee;
+  --vm-on-dark: #e9eef5;
+  --vm-on-dark-muted: #a9b6ca;
+  --vm-mint: #7fd3a6;
+
+  font-family: var(--font-vm-schibsted), "Helvetica Neue", Arial, sans-serif;
+  color: var(--vm-ink);
+}
+.vm .vm-mono {
+  font-family: var(--font-vm-jetbrains), Menlo, Consolas, monospace;
+}

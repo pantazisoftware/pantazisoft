@@ -7,6 +7,8 @@ import { bookifyReplicas } from "./bookify";
 import { webscoreReplicas } from "./webscore";
 import { gdprfixReplicas } from "./gdprfix";
 import { memoReplicas } from "./memo";
+import { vayamailReplicas } from "./vayamail";
+import { shotfastReplicas } from "./shotfast";
 
 /**
  * One replica per feature, in the same order as `features` in each product's
@@ -20,6 +22,8 @@ export const replicas: Record<ProductSlug, ComponentType[]> = {
   webscore: webscoreReplicas,
   gdprfix: gdprfixReplicas,
   memo: memoReplicas,
+  vayamail: vayamailReplicas,
+  shotfast: shotfastReplicas,
 };
 
 export { ReplicaStage } from "./stage";

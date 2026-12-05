@@ -46,6 +46,16 @@ import {
   siWoocommerce,
   siWordpress,
   siXiaomi,
+  siGmail,
+  siGoogle,
+  siZoho,
+  siCpanel,
+  siPlesk,
+  siHostinger,
+  siThunderbird,
+  siGooglechrome,
+  siProducthunt,
+  siX,
 } from "simple-icons";
 import {
   Archive,
@@ -171,6 +181,21 @@ const tech = {
   chromecast: { label: "Chromecast", brand: siGooglecast },
   nvidiashield: { label: "Nvidia Shield", brand: siNvidia },
   mibox: { label: "Xiaomi Mi Box", brand: siXiaomi },
+
+  // Mail hosts and clients
+  gmail: { label: "Gmail", brand: siGmail },
+  googleworkspace: { label: "Google Workspace", brand: siGoogle },
+  zoho: { label: "Zoho Mail", brand: siZoho },
+  cpanel: { label: "cPanel", brand: siCpanel },
+  plesk: { label: "Plesk", brand: siPlesk },
+  hostinger: { label: "Hostinger", brand: siHostinger },
+  thunderbird: { label: "Thunderbird", brand: siThunderbird },
+  applemail: { label: "Apple Mail", brand: siApple },
+
+  // Where screenshots end up
+  googlechrome: { label: "Chrome", brand: siGooglechrome },
+  producthunt: { label: "Product Hunt", brand: siProducthunt },
+  x: { label: "X", brand: siX },
 } satisfies Record<string, Tech>;
 
 export type TechId = keyof typeof tech;

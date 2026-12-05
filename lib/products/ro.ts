@@ -1389,4 +1389,364 @@ export const ro: Record<ProductSlug, ProductCopy> = {
       },
     ],
   },
+
+  vayamail: {
+    name: "VayaMail",
+    category: "Unealtă de migrare a emailului",
+    tagline:
+      "Mută o căsuță de email la un nou host prin IMAP: toate folderele, datele originale și starea citit/necitit, fără nimic copiat de două ori.",
+    title: "VayaMail — Mută emailul la un nou host fără să pierzi nimic",
+    description:
+      "Migrează o căsuță de email de la un host la altul prin IMAP: toate folderele, datele originale, starea citit/necitit și marcajele, fără duplicate. Gratuit până la 1 GB.",
+    keywords: [
+      "migrare email",
+      "migrare IMAP",
+      "mutare email la alt host",
+      "migrare email cPanel",
+      "mutare email în Google Workspace",
+      "import mbox în IMAP",
+      "migrare email în masă",
+    ],
+    h1: "VayaMail: mută-ți emailul la un nou host fără să pierzi nimic",
+    lead: "VayaMail copiază o căsuță de email direct de pe serverul vechi pe cel nou, prin IMAP, sau importă mesajele salvate de Thunderbird, Apple Mail ori Gmail Takeout. Toate folderele, datele originale și starea citit/necitit ajung pe noul server, și nimic nu e copiat de două ori.",
+    facts: [
+      { label: "Tip", value: "Aplicație web și unealtă în linia de comandă" },
+      { label: "Funcționează cu", value: "Orice căsuță IMAP" },
+      { label: "Gratuit", value: "O căsuță de până la 1 GB, fără cont" },
+      { label: "Căsuța veche", value: "Doar citită, niciodată modificată" },
+    ],
+    overview: [
+      "Când schimbi hostul de email, de obicei trebuie mutați ani întregi de mesaje: de pe un hosting partajat cu cPanel, Plesk sau DirectAdmin la alt host, în Google Workspace sau în Zoho. VayaMail face asta prin IMAP. Introduci adresa veche și pe cea nouă, cu parolele lor, iar aplicația găsește setările serverelor, testează ambele conexiuni, îți arată ce foldere va copia și pornește.",
+      "Mesajele trec direct de pe un server pe celălalt și nu sunt stocate niciodată. Sent, Drafts, Trash și Spam sunt potrivite după rol, oricum s-ar numi pe fiecare server, iar fiecare mesaj își păstrează data primirii, starea citit/necitit și marcajele. O migrare poate fi reluată sau repetată fără duplicate, iar după ce schimbi înregistrările MX ale domeniului, o sincronizare copiază doar mesajele sosite între timp.",
+    ],
+    features: [
+      {
+        title: "Toate folderele, potrivite după rol",
+        body: "Structura de foldere este refăcută pe noul server. Sent, Drafts, Trash și Spam ajung la locul lor chiar dacă cele două servere le numesc diferit.",
+      },
+      {
+        title: "Datele, starea citit și marcajele, păstrate",
+        body: "Fiecare mesaj își păstrează data primirii, starea citit/necitit, steluța, marcajele de răspuns și ciornă, plus atașamentele.",
+      },
+      {
+        title: "Nimic copiat de două ori",
+        body: "Mesajele care există deja în căsuța nouă sunt sărite, așa că o migrare poate fi reluată sau rulată din nou. După schimbarea MX, o sincronizare aduce doar ce a sosit între timp.",
+      },
+      {
+        title: "Doar citire, cu datele protejate",
+        body: "Nimic din căsuța veche nu e șters, mutat sau marcat ca citit. Mesajele nu sunt stocate, iar parolele sunt criptate doar pe durata migrării și șterse la final.",
+      },
+      {
+        title: "Setările serverelor, găsite automat",
+        body: "Scrii cele două adrese, iar VayaMail găsește serverele IMAP, porturile și securitatea pentru fiecare, inclusiv pentru Gmail, Outlook.com, Zoho și hostingurile obișnuite.",
+      },
+      {
+        title: "Import din fișiere salvate",
+        body: "Încarci fișiere .mbox și .eml din Thunderbird, Apple Mail sau Gmail Takeout direct într-o căsuță. Fișierele sunt citite în browser și nu sunt stocate.",
+      },
+      {
+        title: "Migrare în masă dintr-un CSV",
+        body: "Muți toată firma sau domeniul unui client deodată: treci căsuțele într-un tabel sau într-un CSV și urmărești progresul fiecăreia.",
+      },
+      {
+        title: "Unealtă gratuită în linia de comandă",
+        body: "Același motor, ca CLI gratuit, fără limită de mărime. Parolele nu părăsesc calculatorul tău, iar CLI-ul importă și fișiere .pst din Outlook.",
+      },
+    ],
+    audience: [
+      "Firme care își schimbă hostul de email",
+      "Agenții și dezvoltatori web care mută domeniile clienților",
+      "Administratori IT care renunță la un server vechi cu cPanel, Plesk sau DirectAdmin",
+      "Echipe care trec în Google Workspace sau Zoho Mail",
+      "Oricine are mesaje vechi în Thunderbird, Apple Mail sau o arhivă Gmail Takeout",
+    ],
+    steps: [
+      {
+        title: "Introdu ambele căsuțe",
+        body: "Scrie adresa veche și pe cea nouă, cu parolele lor. VayaMail găsește setările serverelor și testează ambele conexiuni.",
+      },
+      {
+        title: "Verifică folderele",
+        body: "Vezi ce foldere vor fi copiate și unde ajung. Trash și Spam sunt lăsate deoparte, dacă nu le incluzi tu.",
+      },
+      {
+        title: "Copiază și sincronizează",
+        body: "Urmărești progresul în timp real și primești un raport cu ce s-a copiat. După schimbarea MX, rulezi o sincronizare pentru mesajele sosite între timp.",
+      },
+    ],
+    lists: [
+      {
+        title: "Prețuri",
+        items: [
+          "Gratuit: o căsuță de până la 1 GB, fără cont",
+          "5 $ pentru o căsuță de orice mărime, cu resincronizări nelimitate timp de 30 de zile",
+          "49 $ o singură dată pentru căsuțe nelimitate, de orice mărime, inclusiv migrări în masă",
+          "Unealta în linia de comandă este gratuită, fără limită de mărime",
+        ],
+        note: "Fără abonament.",
+      },
+    ],
+    freeTools: [
+      {
+        name: "Găsitor de setări email",
+        body: "Serverul, portul și securitatea IMAP, SMTP și POP3 pentru orice adresă.",
+        href: "https://vayamail.com/tools/email-settings",
+      },
+      {
+        name: "Verificare server de mail",
+        body: "Ce răspunde pe fiecare port standard, cu TLS și metodele de autentificare.",
+        href: "https://vayamail.com/tools/mail-server-check",
+      },
+      {
+        name: "Verificare certificat SSL de mail",
+        body: "Cine a emis certificatul unui server de mail, ce nume acoperă și când expiră.",
+        href: "https://vayamail.com/tools/ssl-check",
+      },
+      {
+        name: "Verificare DNS pentru email",
+        body: "MX, SPF, DKIM și DMARC, cu problemele care trimit mesajele în spam.",
+        href: "https://vayamail.com/tools/dns-check",
+      },
+      {
+        name: "Verificare BIMI",
+        body: "Dacă logoul tău poate apărea lângă mesajele tale în inbox.",
+        href: "https://vayamail.com/tools/bimi-checker",
+      },
+      {
+        name: "Generator BIMI",
+        body: "Transformă un logo SVG în formatul cerut de BIMI și scrie înregistrarea DNS.",
+        href: "https://vayamail.com/tools/bimi-generator",
+      },
+      {
+        name: "Analizor de antete email",
+        body: "Serverele prin care a trecut un mesaj, întârzierile și rezultatele SPF, DKIM și DMARC.",
+        href: "https://vayamail.com/tools/email-header-analyzer",
+      },
+      {
+        name: "Creator de semnătură email",
+        body: "O semnătură gata de lipit în Gmail, Outlook, Apple Mail sau Thunderbird.",
+        href: "https://vayamail.com/tools/email-signature",
+      },
+    ],
+    faqs: [
+      {
+        q: "Pierd vreun mesaj?",
+        a: "Nu. Fiecare folder e copiat cu datele originale, starea citit/necitit și marcajele, iar căsuța veche este doar citită, niciodată modificată. Ce nu poate fi copiat, de exemplu un mesaj prea mare pentru noul host, apare în raport, cu motivul.",
+      },
+      {
+        q: "Pot rula migrarea din nou?",
+        a: "Da. Mesajele care există deja în căsuța nouă sunt recunoscute după Message-ID și mărime și sunt sărite, așa că o migrare poate fi reluată sau repetată fără duplicate.",
+      },
+      {
+        q: "Ce se întâmplă cu parolele mele?",
+        a: "În aplicația web sunt păstrate criptat doar pe durata migrării și șterse când anulezi sau ceri asta, ori automat la 24 de ore după ce migrarea se termină. Cu unealta în linia de comandă nu părăsesc niciodată calculatorul tău.",
+      },
+      {
+        q: "Funcționează cu Gmail și Outlook.com?",
+        a: "Da, cu o parolă de aplicație. Conturile de serviciu Microsoft 365 care cer autentificare Microsoft nu sunt încă suportate.",
+      },
+      {
+        q: "Pot importa mesaje din Thunderbird sau Apple Mail?",
+        a: "Da. Încarci fișierele .mbox sau .eml în browser, iar VayaMail le pune în căsuța nouă. Fișierele .pst din Outlook se importă cu unealta gratuită în linia de comandă.",
+      },
+      {
+        q: "Cât costă?",
+        a: "O căsuță de până la 1 GB este gratuită. Căsuțele mai mari costă 5 $ fiecare, sau 49 $ o singură dată pentru căsuțe nelimitate. Nu există abonament, iar unealta în linia de comandă e gratuită.",
+      },
+    ],
+    imageAlt:
+      "VayaMail: mută-ți emailul la un nou host fără să pierzi nimic.",
+    screenshots: [
+      {
+        alt: "Pagina principală VayaMail, cu câmpurile pentru căsuța veche și cea nouă și o migrare de pe cPanel pe Hostinger în desfășurare",
+        caption: "Începi cu două adrese",
+      },
+      {
+        alt: "Asistentul de migrare VayaMail care cere adresa și parola căsuței vechi, cu cei patru pași listați",
+        caption: "Asistentul de migrare",
+      },
+      {
+        alt: "Pagina de import VayaMail pentru fișiere mbox și eml salvate de Thunderbird, Apple Mail sau Gmail Takeout",
+        caption: "Import din fișiere salvate",
+      },
+      {
+        alt: "Pagina uneltei VayaMail în linia de comandă, cu un terminal care arată o migrare încheiată",
+        caption: "Unealta în linia de comandă",
+      },
+      {
+        alt: "Verificarea DNS pentru email din VayaMail, cu înregistrările MX și SPF ale unui domeniu",
+        caption: "Verificare DNS pentru email",
+      },
+    ],
+  },
+
+  shotfast: {
+    name: "ShotFast",
+    category: "Editor de mockup-uri pentru capturi de ecran",
+    tagline:
+      "Mockup-uri reușite din capturi de ecran și imagini pentru App Store în câteva secunde, gratuit, în browser.",
+    title: "ShotFast — Mockup-uri din capturi de ecran și imagini App Store",
+    description:
+      "Transformă o captură de ecran într-un mockup reușit, cu rame de dispozitive, unghiuri 3D și fundaluri, sau creează seturi pentru App Store și Google Play. Gratuit.",
+    keywords: [
+      "generator mockup captură de ecran",
+      "capturi de ecran App Store",
+      "mockup telefon",
+      "mockup browser",
+      "mockup 3D",
+      "capturi de ecran Google Play",
+      "imagine Product Hunt",
+    ],
+    h1: "ShotFast: capturi de ecran reușite în câteva secunde",
+    lead: "ShotFast transformă orice captură de ecran într-o imagine îngrijită. O pui în editor și alegi un stil: telefoane, tablete, laptopuri și browsere redate în 3D real, fundaluri, texte și watermark. Sau creezi un set complet de imagini pentru App Store și Google Play, în toate dimensiunile cerute.",
+    facts: [
+      { label: "Tip", value: "Aplicație web" },
+      { label: "Rulează în", value: "Orice browser modern" },
+      { label: "Planul gratuit", value: "Fără cont, imaginile rămân pe dispozitiv" },
+      { label: "Limbi", value: "Engleză, franceză, germană, spaniolă" },
+    ],
+    overview: [
+      "ShotFast este un editor de capturi de ecran pentru dezvoltatori de aplicații, fondatori și oameni de marketing care au nevoie de imagini bune ale produsului fără să deschidă un program de design. Pagina principală este chiar editorul: lipești o captură, alegi o ramă, un unghi și un fundal, apoi exporți.",
+      "Modul App Store creează seturi complete pentru App Store, Mac App Store și Google Play, cu texte în mai multe limbi, exportate într-o singură arhivă .zip. Totul se procesează în browser, așa că pe planul gratuit imaginile nu părăsesc niciodată dispozitivul. Pro adaugă mai multe rame, export 4×, straturi în Studio, o bibliotecă în cloud și un server MCP pentru agenți AI.",
+    ],
+    features: [
+      {
+        title: "Rame de dispozitive și browsere",
+        body: "Sticlă, browser luminos și întunecat și o ramă de telefon, gratuit. Pro adaugă telefoane Android, tablete, laptopuri, desktopuri, ceasuri și ferestre de sistem, inclusiv în variante clay.",
+      },
+      {
+        title: "Unghiuri 3D reale",
+        body: "Orbită, rotire, înclinare, perspectivă și zoom pentru fiecare imagine, cu presetări precum Hero, Isometric și Lay flat. Tragi de imagine ca s-o rotești.",
+      },
+      {
+        title: "Fundaluri, texte și watermark",
+        body: "Degradeuri, imagini de fundal și forme în spatele capturii, un titlu deasupra și watermarkul tău în colț.",
+      },
+      {
+        title: "Seturi pentru App Store și Google Play",
+        body: "Toate imaginile setului într-o bandă de slide-uri, fiecare dimensiune cerută de App Store, Mac App Store și Google Play și texte în mai multe limbi, exportate într-un singur .zip.",
+      },
+      {
+        title: "Studio pentru capturi de pagini",
+        body: "Deschizi o captură sau prinzi o pagină cu extensia de Chrome, apoi ridici carduri și butoane din ea și adaugi adâncime, 3D, note și zone ascunse.",
+      },
+      {
+        title: "Privat din construcție",
+        body: "Imaginile sunt procesate în browser. Părăsesc dispozitivul doar dacă ai un plan plătit și alegi să le salvezi în bibliotecă.",
+      },
+      {
+        title: "Exporturi clare",
+        body: "PNG, JPG sau WebP la 1× gratuit, 2× și 4× cu Pro, până la 8192 px pe latura lungă, sau direct în clipboard.",
+      },
+      {
+        title: "Server MCP pentru agenți AI",
+        body: "Conectezi Claude, Codex, Cursor sau Grok, descrii imaginea dorită și dai o captură. Agentul o randează cu același motor ca editorul.",
+      },
+    ],
+    audience: [
+      "Dezvoltatori independenți care publică în App Store și Google Play",
+      "Fondatori care pregătesc o lansare pe Product Hunt sau X",
+      "Oameni de marketing care au nevoie de imagini ale produsului fără designer",
+      "Dezvoltatori care scriu documentație, changeloguri și articole",
+      "Agenții care pregătesc capturi pentru aplicațiile clienților",
+    ],
+    steps: [
+      {
+        title: "Pune o captură de ecran",
+        body: "O lipești, o tragi în editor sau alegi un fișier. Rămâne în browserul tău.",
+      },
+      {
+        title: "Alege un stil",
+        body: "Pornești de la o presetare, apoi schimbi rama, unghiul, fundalul și textul.",
+      },
+      {
+        title: "Exportă",
+        body: "Descarci un PNG, JPG sau WebP, îl copiezi în clipboard sau exporți tot setul App Store ca .zip.",
+      },
+    ],
+    lists: [
+      {
+        title: "Gratuit și Pro",
+        items: [
+          "Gratuit: rame, fundaluri, orbită și zoom, text și export 1×, fără cont",
+          "Pro: 9 $ pe lună sau 79 $ pe an, cu toate ramele, export 2× și 4×, seturi App Store mai mari, straturi în Studio, bibliotecă în cloud și serverul MCP",
+          "Abonament de 7 zile: toate funcțiile Pro de editare și export timp de 7 zile, 7 $ o singură dată, fără reînnoire",
+          "Founder pass: Pro pe viață, 149 $ o singură dată, în număr limitat",
+        ],
+      },
+    ],
+    freeTools: [
+      {
+        name: "Generator de mockup iPhone",
+        body: "Pune o captură de aplicație într-o ramă de telefon, cu fundal și înclinare 3D.",
+        href: "https://shotfa.st/iphone-mockup",
+      },
+      {
+        name: "Generator de mockup browser",
+        body: "Încadrează o captură de site într-o ramă de browser luminoasă sau întunecată, cu adresă editabilă.",
+        href: "https://shotfa.st/browser-mockup",
+      },
+      {
+        name: "Capturi de ecran pentru Google Play",
+        body: "Imagini de magazin cu texte și rame Android, în dimensiunile cerute de Play Console.",
+        href: "https://shotfa.st/google-play-screenshots",
+      },
+      {
+        name: "Imagini pentru galeria Product Hunt",
+        body: "Imagini de 1270 × 760 cu rame, fundaluri și texte.",
+        href: "https://shotfa.st/product-hunt-gallery-image",
+      },
+      {
+        name: "Generator de imagini Open Graph",
+        body: "Imagini de previzualizare de 1200 × 630 dintr-o captură și un titlu.",
+        href: "https://shotfa.st/og-image",
+      },
+    ],
+    faqs: [
+      {
+        q: "ShotFast este gratuit?",
+        a: "Da. Ramele, fundalurile, orbita și zoomul, textul și exportul 1× sunt gratuite și nu cer cont. Pro adaugă mai multe rame, export 2× și 4×, seturi App Store mai mari, straturi în Studio și o bibliotecă în cloud.",
+      },
+      {
+        q: "Capturile mele sunt încărcate pe un server?",
+        a: "Nu. Totul se procesează în browser. Imaginile părăsesc dispozitivul doar dacă ai un plan plătit și alegi să le salvezi în bibliotecă.",
+      },
+      {
+        q: "Poate face capturi de ecran pentru App Store?",
+        a: "Da. Modul App Store creează un set complet pentru App Store, Mac App Store și Google Play, în toate dimensiunile cerute și cu texte în mai multe limbi, și îl exportă ca un singur .zip.",
+      },
+      {
+        q: "Pot înclina captura în 3D?",
+        a: "Da. Fiecare imagine are orbită, rotire, înclinare, perspectivă și zoom, cu presetări precum Hero, Isometric și Lay flat.",
+      },
+      {
+        q: "Poate un agent AI să facă imaginile?",
+        a: "Da. Cu Pro primești un server MCP: conectezi Claude, Codex, Cursor, Grok sau alt client MCP și ceri un mockup sau un set App Store în cuvinte simple.",
+      },
+      {
+        q: "În ce limbi este editorul?",
+        a: "Engleză, franceză, germană și spaniolă.",
+      },
+    ],
+    imageAlt:
+      "ShotFast: mockup-uri din capturi de ecran și imagini pentru App Store în câteva secunde, gratuit, în browser.",
+    screenshots: [
+      {
+        alt: "Editorul de mockup ShotFast cu o captură de site înclinată în 3D pe un fundal albastru",
+        caption: "Editorul de mockup",
+      },
+      {
+        alt: "Modul App Store din ShotFast, cu un set de trei capturi de iPhone și texte",
+        caption: "Set pentru App Store",
+      },
+      {
+        alt: "Studio ShotFast cu o captură de pagină web într-o ramă de browser, înclinată",
+        caption: "Studio",
+      },
+      {
+        alt: "Pagina serverului MCP ShotFast pentru conectarea Claude, Codex, Cursor sau Grok",
+        caption: "Server MCP pentru agenți AI",
+      },
+    ],
+  },
 };

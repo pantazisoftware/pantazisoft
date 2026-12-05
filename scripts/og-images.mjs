@@ -35,6 +35,8 @@ const CARDS = [
   "webscore",
   "gdprfix",
   "memo",
+  "vayamail",
+  "shotfast",
 ];
 
 const only = process.argv.slice(2);

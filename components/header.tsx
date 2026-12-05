@@ -120,9 +120,20 @@ export function Header({ locale }: { locale: Locale }) {
 
         <Link
           href={href(locale, "/")}
-          className="order-0 flex items-center gap-2.5 text-[1.125rem] font-semibold tracking-tight text-ink lg:order-2"
+          className="logo-link order-0 flex items-center gap-2.5 text-[1.125rem] font-semibold tracking-tight text-ink lg:order-2"
         >
-          <Image src="/logo-transparent.svg" alt="" width={24} height={17} />
+          {/* Inline so the two halves can move on hover: they turn 90°,
+              close into one disc, then part again (globals.css, .logo-mark). */}
+          <svg
+            viewBox="0 0 100 70"
+            width={24}
+            height={17}
+            aria-hidden="true"
+            className="logo-mark overflow-visible"
+          >
+            <path className="logo-rise" fill="#0b0b0c" d="M0 35A35 35 0 0 1 70 35Z" />
+            <path className="logo-fall" fill="#7ccf00" d="M30 35H100A35 35 0 0 1 30 35Z" />
+          </svg>
           PantaziSoft
         </Link>
 

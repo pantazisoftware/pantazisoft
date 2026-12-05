@@ -1,0 +1,95 @@
+/* ── ShotFast scope ───────────────────────────────────────────────────────
+   ShotFast's dark glass system, copied from its src/styles/global.css
+   (@theme and :root): stage, ink, accent, the glass, card and inset fills,
+   the gloss of a selected control, and its radii. ShotFast uses the system
+   UI face (SF Pro on Apple devices), so nothing is downloaded for it.
+   Prefixed --sf-* so nothing collides with this site's tokens. */
+.sf {
+  --sf-stage: #0a0a0c;
+  --sf-ink: #f2f2f0;
+  --sf-ink-2: #a1a1a6;
+  --sf-ink-3: #939399;
+  --sf-accent: #2d5bff;
+  --sf-accent-light: #a6b8ff;
+  --sf-ok: #2ec27e;
+  --sf-glass: rgb(24 24 28 / 0.58);
+  --sf-glass-border: rgb(255 255 255 / 0.08);
+  --sf-card: rgb(255 255 255 / 0.035);
+  --sf-card-border: rgb(255 255 255 / 0.06);
+  --sf-inset: rgb(0 0 0 / 0.35);
+  --sf-sel: rgb(255 255 255 / 0.2);
+
+  font-family: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--sf-ink);
+}
+
+/* The stage: ShotFast's canvas backdrop, a blue glow on near-black. */
+.sf .sf-stage {
+  background:
+    radial-gradient(120% 90% at 20% 0%, rgb(45 91 255 / 0.28), transparent 60%),
+    var(--sf-stage);
+}
+
+/* A glass panel (Panel in editor/ui) and a card inside it. */
+.sf .sf-panel {
+  background: var(--sf-glass);
+  border: 1px solid var(--sf-glass-border);
+  border-radius: 26px;
+  backdrop-filter: blur(20px);
+}
+.sf .sf-card {
+  background: var(--sf-card);
+  border: 1px solid var(--sf-card-border);
+  border-radius: 18px;
+}
+.sf .sf-tile {
+  background: var(--sf-card);
+  border: 1px solid var(--sf-card-border);
+  border-radius: 10px;
+}
+/* A selected tile or segment: lighter fill, gloss and a bright top rim. */
+.sf .sf-sel {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.16), rgb(255 255 255 / 0)), var(--sf-sel);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.36);
+  border-color: rgb(255 255 255 / 0.2);
+}
+.sf .sf-label {
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sf-ink-2);
+}
+.sf .sf-mono {
+  font-family: "Geist Mono", ui-monospace, Menlo, monospace;
+}
+.sf .sf-pro {
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 1px 4px;
+  border-radius: 4px;
+  color: var(--sf-accent-light);
+  background: rgb(45 91 255 / 0.25);
+}
+
+/* Zoom & orbit: the shot swings from Front to Hero and back, and the pad's
+   dot follows. At rest (paused, reduced motion) both sit at Hero. */
+.sf .sf-orbit {
+  transform: rotateX(18deg) rotateY(-22deg);
+  animation: sf-orbit var(--cycle, 6s) var(--ease) infinite;
+}
+@keyframes sf-orbit {
+  0%, 12% { transform: rotateX(0deg) rotateY(0deg); }
+  45%, 85% { transform: rotateX(18deg) rotateY(-22deg); }
+  100% { transform: rotateX(0deg) rotateY(0deg); }
+}
+.sf .sf-orbit-dot {
+  left: 35%;
+  top: 30%;
+  animation: sf-orbit-dot var(--cycle, 6s) var(--ease) infinite;
+}
+@keyframes sf-orbit-dot {
+  0%, 12% { left: 50%; top: 50%; }
+  45%, 85% { left: 35%; top: 30%; }
+  100% { left: 50%; top: 50%; }
+}

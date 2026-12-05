@@ -10,7 +10,9 @@ export type ProductSlug =
   | "bookify"
   | "webscore"
   | "gdprfix"
-  | "memo";
+  | "memo"
+  | "vayamail"
+  | "shotfast";
 
 export type ProductKind = "ios" | "web";
 
